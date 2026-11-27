@@ -14,3 +14,52 @@ xcuserdata/
 # Cloudflare / Wrangler
 .wrangler/
 node_modules/
+
+# ---- mac-sync 2026-11-27: secrets ----
+.env
+.env.*
+!.env.example
+!.env.sample
+*.pem
+*.p8
+*.p12
+*.cer
+*.certSigningRequest
+*.mobileprovision
+*.provisionprofile
+secrets.json
+Secrets.plist
+Secrets.xcconfig
+GoogleService-Info.plist
+credentials.json
+service-account*.json
+*.keystore
+*.jks
+
+# ---- build output ----
+xcuserdata/
+*.xcuserstate
+*.xcscmblueprint
+DerivedData/
+build/
+Build/
+.build/
+*.ipa
+*.dSYM
+*.dSYM.zip
+*.app.zip
+
+# ---- dependencies / caches ----
+node_modules/
+.next/
+out/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+Pods/
+.gradle/
+
+# ---- os ----
+.DS_Store
